@@ -62,7 +62,6 @@ Sort patient list by:
 
 ---
 
-## 📂 Project Structure
 ## 📁 Project Structure
 
 ```
