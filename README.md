@@ -201,7 +201,7 @@ MongoDB Database
 
 ## 📷 Database ER Diagram
 
-![Patient Schema](patient_schema_diagram.png)
+<img width="959" height="497" alt="Screenshot 2025-11-22 093552" src="https://github.com/user-attachments/assets/25c2ade1-0eb1-45da-b369-510f21d67936" />
 
 ---
 
