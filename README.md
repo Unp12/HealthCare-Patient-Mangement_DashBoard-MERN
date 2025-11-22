@@ -63,6 +63,7 @@ Sort patient list by:
 ---
 
 ## 📂 Project Structure
+---
 📦 healthcare-patient-management
 ┣ 📂 server
 │ ┣ 📂 config
@@ -87,12 +88,6 @@ Sort patient list by:
 │ ┣ 📜 api.js
 │ ┗ 📜 package.json
 ┗ 📜 README.md
-
-
-
-
-
-
 
 ---
 
@@ -157,6 +152,12 @@ PORT=5000
 ### 5️⃣ Start backend server
 
 ### 6️⃣ Start frontend React app
+
+
+<img width="950" height="472" alt="Screenshot 2025-11-22 080248" src="https://github.com/user-attachments/assets/ad76acf5-3145-4250-b673-7e6b3e4c77f6" />
+
+<img width="953" height="474" alt="Screenshot 2025-11-22 080058" src="https://github.com/user-attachments/assets/5982b47c-83e5-402b-a2dc-d66680afc414" />
+
 
 ---
 
