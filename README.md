@@ -1,71 +1,213 @@
-# Getting Started with Create React App
+# 🏥 Healthcare Patient Management System (MERN Stack)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack MERN application designed to manage healthcare patient records with **CRUD operations**, **search**, **filters**, **sorting**, and **pagination**.  
+This project follows clean MVC architecture and is fully optimized for interview-level and production-level learning.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Tech Stack
 
-### `npm start`
+### **Frontend**
+- React.js
+- JavaScript (ES6+)
+- Fetch API / Axios
+- CSS3 (Custom UI styling)
+- Component-based architecture
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### **Backend**
+- Node.js
+- Express.js
+- Mongoose
+- REST APIs
+- MVC Pattern
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### **Database**
+- MongoDB (NoSQL)
+- Mongoose ODM
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🎯 Features
 
-### `npm run build`
+### 🩺 **Patient Management**
+- Add new patients  
+- Edit existing patient data  
+- Delete patients  
+- View all patients in a table/grid format  
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 🔍 **Search**
+- Search by **MRN**, **Name**, **Email**, **Phone**, or **Problem**
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 🧪 **Filters**
+- Filter by **Gender**
+- Filter by **Blood Group**
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 🔃 **Sorting**
+Sort patient list by:
+- First Name  
+- Age  
+- Blood Group  
+- Last Visit  
+- Created Date  
 
-### `npm run eject`
+### 📄 **Pagination**
+- Server-side pagination for better performance  
+- Custom limit and page controls  
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 🎨 **UI Highlights**
+- Clean dashboard layout  
+- Stylish grid table  
+- Patient badges  
+- Responsive form design  
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📂 Project Structure
+📦 healthcare-patient-management
+┣ 📂 server
+│ ┣ 📂 config
+│ │ ┗ db.js
+│ ┣ 📂 controllers
+│ │ ┗ patientController.js
+│ ┣ 📂 models
+│ │ ┗ Patient.js
+│ ┣ 📂 routes
+│ │ ┗ patientRoutes.js
+│ ┣ 📜 server.js
+│ ┗ 📜 .env
+┣ 📂 client
+│ ┣ 📂 components
+│ │ ┣ PatientDashboard.jsx
+│ │ ┣ PatientTable.jsx
+│ │ ┣ PatientForm.jsx
+│ │ ┣ FiltersBar.jsx
+│ │ ┗ Pagination.jsx
+│ ┣ 📜 App.js
+│ ┣ 📜 App.css
+│ ┣ 📜 api.js
+│ ┗ 📜 package.json
+┗ 📜 README.md
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🗄️ Database Schema (Patient)
 
-### Making a Progressive Web App
+| Field | Type | Description |
+|-------|--------|------------------|
+| _id | ObjectId | Primary key |
+| mrn | String | Medical Record Number (Unique) |
+| firstName | String | Patient first name |
+| lastName | String | Patient last name |
+| gender | String | Male / Female / Other |
+| age | Number | Patient age |
+| phone | String | Contact number |
+| email | String | Email address |
+| bloodGroup | String | A+, B-, O+, etc. |
+| patientProblem | String | Patient symptoms or condition |
+| status | String | Active / Inactive |
+| lastVisit | Date | Last checkup date |
+| createdAt | Date | Auto-generated timestamp |
+| updatedAt | Date | Auto-generated timestamp |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 🔗 API Endpoints
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### **GET /api/patients**
+Fetch all patients with:
 
-### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### **GET /api/patients/:id**
+Get a single patient by ID.
 
-### `npm run build` fails to minify
+### **POST /api/patients**
+Create a new patient.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# HealthCare-Project-Mangement-DashBoard-MERN
+### **PUT /api/patients/:id**
+Update an existing patient.
+
+### **DELETE /api/patients/:id**
+Delete patient by ID.
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the repo
+
+
+### 2️⃣ Install server dependencies
+cd server
+npm install
+
+### 3️⃣ Install client dependencies
+cd client
+npm install
+
+### 4️⃣ Create `.env` file in server folder
+MONGO_URI=mongodb://127.0.0.1:27017/healthcare_db
+PORT=5000
+
+### 5️⃣ Start backend server
+
+### 6️⃣ Start frontend React app
+
+---
+
+## 🔥 Full Workflow (React → Express → MongoDB)
+
+React (UI)
+↓ fetch/axios
+Express.js Routes (patientRoutes.js)
+↓
+Controller (patientController.js)
+↓
+Mongoose Model (Patient.js)
+↓
+MongoDB Database
+
+
+- React updates state  
+- Makes API call  
+- Express receives request  
+- Controller applies business logic  
+- Mongoose queries MongoDB  
+- JSON response sent back  
+- React re-renders UI  
+
+---
+
+## 🎓 What I Learned
+
+- Full MERN architecture  
+- React state & lifecycle (useState, useEffect)  
+- How REST APIs work  
+- Express routing + middleware  
+- Mongoose schemas & CRUD  
+- Server-side search/filter/sort/pagination  
+- Clean MVC folder structure  
+- Full-stack integration techniques  
+- Error handling  
+- Professional documentation & UML diagrams  
+
+---
+
+## 📷 Database ER Diagram
+
+![Patient Schema](patient_schema_diagram.png)
+
+---
+
+## 🤝 Contributing
+Pull requests are welcome!
+
+---
+
+## ⭐ License
+This project is open-source under the **UNP**.
