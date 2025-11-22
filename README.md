@@ -63,33 +63,34 @@ Sort patient list by:
 ---
 
 ## 📂 Project Structure
----
-📦 healthcare-patient-management
-┣ 📂 server
-│ ┣ 📂 config
-│ │ ┗ db.js
-│ ┣ 📂 controllers
-│ │ ┗ patientController.js
-│ ┣ 📂 models
-│ │ ┗ Patient.js
-│ ┣ 📂 routes
-│ │ ┗ patientRoutes.js
-│ ┣ 📜 server.js
-│ ┗ 📜 .env
-┣ 📂 client
-│ ┣ 📂 components
-│ │ ┣ PatientDashboard.jsx
-│ │ ┣ PatientTable.jsx
-│ │ ┣ PatientForm.jsx
-│ │ ┣ FiltersBar.jsx
-│ │ ┗ Pagination.jsx
-│ ┣ 📜 App.js
-│ ┣ 📜 App.css
-│ ┣ 📜 api.js
-│ ┗ 📜 package.json
-┗ 📜 README.md
+## 📁 Project Structure
 
----
+```
+📦 healthcare-patient-management
+ ┣ 📂 server
+ │ ┣ 📂 config
+ │ │ ┗ db.js
+ │ ┣ 📂 controllers
+ │ │ ┗ patientController.js
+ │ ┣ 📂 models
+ │ │ ┗ Patient.js
+ │ ┣ 📂 routes
+ │ │ ┗ patientRoutes.js
+ │ ┣ 📜 server.js
+ │ ┗ 📜 .env
+ ┣ 📂 client
+ │ ┣ 📂 components
+ │ │ ┣ PatientDashboard.jsx
+ │ │ ┣ PatientTable.jsx
+ │ │ ┣ PatientForm.jsx
+ │ │ ┣ FiltersBar.jsx
+ │ │ ┗ Pagination.jsx
+ │ ┣ 📜 App.js
+ │ ┣ 📜 App.css
+ │ ┣ 📜 api.js
+ │ ┗ 📜 package.json
+ ┗ 📜 README.md
+```
 
 ## 🗄️ Database Schema (Patient)
 
